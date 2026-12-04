@@ -1,0 +1,7 @@
+mp-api
+pymatgen
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
